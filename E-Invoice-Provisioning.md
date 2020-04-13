@@ -6,6 +6,10 @@ Install Open JDK 8
 
 `apt-get install openjdk-8-jdk`
 
+Install GTK
+
+`apt-get install libgtk2.0`
+
 Install Language Pack and Font
 
 https://help.accusoft.com/PrizmDoc/v12.1/HTML/Installing_Asian_Fonts_on_Ubuntu_and_Debian.html

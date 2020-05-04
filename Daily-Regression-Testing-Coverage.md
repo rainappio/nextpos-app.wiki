@@ -34,10 +34,14 @@
 
 ### Order History
 * search order history with:
-** specified date range
+*** specified date range
+
 ** shift
+
 ** today
+
 ** week
+
 ** month
 
 ### Report

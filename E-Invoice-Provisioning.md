@@ -26,7 +26,20 @@ Create a Docker Container
 
 `sudo docker run -it --name turnkey2 -v ~/Downloads/e-invoice/turnkey/:/source -e DISPLAY=192.168.2.244:0 ubuntu:latest bash`
 
-./runFirst.sct
+`./runFirst.sct`
 
 Set working directory
+
+Start Turnkey Software
+
+`./einvTurnkey.sct`
+
+
+Reference:
+
+工商憑證 Official Site
+
+https://moeaca.nat.gov.tw/other/index.html
+
+
 

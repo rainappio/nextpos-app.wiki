@@ -22,6 +22,10 @@ https://askubuntu.com/questions/359753/gtk-warning-locale-not-supported-by-c-lib
 
 Make setenv and *.sct file executable
 
+Create a Docker Container
+
+`sudo docker run -it --name turnkey2 -v ~/Downloads/e-invoice/turnkey/:/source -e DISPLAY=192.168.2.244:0 ubuntu:latest bash`
+
 ./runFirst.sct
 
 Set working directory

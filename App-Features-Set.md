@@ -28,7 +28,19 @@
   * retain scroll offset when navigating between order details
   * copy order
   * delete order
-* 
+* Sales Report
+  * retain the same search criteria as Order History
+  * sales summary includes sales total, service charge and discount
+  * sales ranking by product and category
+  * monthly sales distribution over the current year.
+* Customer Statistics
+  * order number distribution across every hour of the day of a given month
+  * orders by order type
+  * orders by age group
+  * orders by visit frequency
+  * orders by gender
+  * customer count grouped by day of the month
+  * average customer spending grouped by day of the month.
 
 ## User and Role Management
 

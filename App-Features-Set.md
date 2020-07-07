@@ -87,6 +87,10 @@
 * Advanced settings
   * apply custom offer
 
+## User Experience
+* Change language
+* Change theme (todo)
+
 ## Announcement
 * Announcement management with built-in icons 
 * Announcement ordering

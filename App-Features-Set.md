@@ -1,11 +1,39 @@
 ## User Actions
 
 * Quick login after token expiry
-* Location based clock in and clock out
+* Change user
+* Location-based clock in and clock out
+
+## Order Management
+
+* Create in-store orders and take-out orders
+* Order and line item state management via order actions
+  * submit (Open -> In Process)
+  * deliver (In Process -> Delivered)
+  * payment (Delivered -> Settled)
+  * delete (* -> Deleted)
+* Change table and demograpahic information
+* Quick add product to order if a matching line item is found.
+* Add product with pre-configured product options and note.
+* Apply line item discount
+* Apply order discount
+* Waive service charge
+* Payment by cash or credit card
+
+## Reporting
+
+* Order history
+  * search by date range, shift, day, week, month
+  * access order details in depth including order action logs
+  * retain scroll offset when navigating between order details
+  * copy order
+  * delete order
+* 
 
 ## User and Role Management
 
 * Manage users (staff)
+* Change password (requires privilege)
 * Manage roles and permissions
 
 ## Store Settings
@@ -18,10 +46,11 @@
 * Order related settings 
   * tax
   * service charge
+  * decimal place (todo)
 
 * Location settings
   * timezone
-  * country
+  * country (todo)
 
 * Advanced settings
   * apply custom offer

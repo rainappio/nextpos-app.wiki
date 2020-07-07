@@ -41,6 +41,26 @@
   * orders by gender
   * customer count grouped by day of the month
   * average customer spending grouped by day of the month.
+* Staff Time Card
+  * monthly total hours by staff over a given month
+  * detailed time card entries of staff over a given month
+  * time card entry details including clock in time, clock out time and total hours
+* Shift History
+  * shift entries of a given month
+  * shift details 
+    * sales total of cash and card transactions 
+    * closing balances
+    * order summaries
+
+## Product Management
+* Category management
+  * apply product options and working area to all underlying products
+* Product management
+* Product option management
+* Product search by keyword
+* Product category ordering
+* pin products to the top
+* display product not assigned to a category
 
 ## User and Role Management
 
@@ -67,4 +87,33 @@
 * Advanced settings
   * apply custom offer
 
-## 
+## Announcement
+* Announcement management with built-in icons 
+* Announcement ordering
+* Display announcements in home screen
+
+## Shift Management
+* Open shift with opening balance, also available in Tables screen.
+* Close shift by initiating shift workflow
+  * Initiate Close Shift
+  * Close Shift
+  * Confirm Close Shift
+* Display most recent shift details
+
+## Offer Management
+* Discount by amount off or percent off
+* Activate/deactivate offers
+* Offer start and end date 
+* Order offer management
+* Product offer management
+  * apply to all products or selected products
+
+## Table Layout Management
+* Table layout management
+  * table visual location management
+* Table management
+
+## Working Area and Printer
+* Printer management
+* Working area management
+  * assign working area to printer(s) to allow order request to be sent to the configured printer

@@ -1,4 +1,1 @@
-
-* git push origin master 推至自己的master上
-* git log --oneline 查看commit紀錄
-* ![](http://imgur.com/uPlaOaV)
+[https://hackmd.io/XOOySmdvT5uqY9DocEK5Jw](https://hackmd.io/XOOySmdvT5uqY9DocEK5Jw)
